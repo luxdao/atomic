@@ -1,4 +1,4 @@
-module github.com/luxfi/atomic
+module lux.network/atomic
 
 go 1.27.1
 

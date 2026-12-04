@@ -23,7 +23,7 @@ package atomic_test
 import (
 	"fmt"
 
-	"github.com/luxfi/atomic"
+	"lux.network/atomic"
 )
 
 func Example() {

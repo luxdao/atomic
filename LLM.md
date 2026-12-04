@@ -1,7 +1,7 @@
 # Hanzo Atomic
 
 ## Overview
-Go module: github.com/luxfi/atomic
+Go module: lux.network/atomic
 
 ## Tech Stack
 - **Language**: Go
