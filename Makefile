@@ -9,8 +9,8 @@ GO_FILES ?= $(shell find . '(' -path .git -o -path vendor ')' -prune -o -name '*
 
 # Also update ignore section in .codecov.yml.
 COVER_IGNORE_PKGS = \
-	github.com/luxfi/atomic/internal/gen-atomicint \
-	github.com/luxfi/atomic/internal/gen-atomicwrapper
+	lux.network/atomic/internal/gen-atomicint \
+	lux.network/atomic/internal/gen-atomicwrapper
 
 .PHONY: build
 build:
